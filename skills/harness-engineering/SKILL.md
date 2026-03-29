@@ -1,6 +1,6 @@
 ---
 name: harness-engineering
-description: Use when starting an agent-first project, structuring a repo for AI coding agents, or wanting to maximize agent throughput and reliability. Based on OpenAI's harness engineering principles from building a million-line codebase with 0 manually-written lines of code.
+description: Use at the start of ANY coding task in a repository — feature work, bug fixes, refactors, or new projects. Applies harness engineering principles to ensure the agent works with and improves the repo's knowledge architecture, mechanical constraints, and feedback loops. Based on OpenAI's principles from building a million-line codebase with 0 manually-written lines of code.
 ---
 
 # Harness Engineering
@@ -13,7 +13,17 @@ Harness engineering is the discipline of building environments, feedback loops, 
 
 The engineer's job shifts from writing code to designing scaffolding — the tools, abstractions, knowledge structures, and mechanical constraints that let agents move fast without decay.
 
-**Announce at start:** "I'm using the harness-engineering skill to set up this agent-first system."
+**Announce at start:** "I'm using the harness-engineering skill."
+
+## How to Apply This Skill on Every Task
+
+Before writing any code, ask and act on these questions:
+
+1. **Is the task legible in the repo?** — Is there a design doc, spec, or execution plan that describes what needs to be done? If not, create one in `docs/` before starting.
+2. **Does `AGENTS.md` need updating?** — If you're touching a new domain or introducing a new pattern, add a pointer to the relevant doc.
+3. **Are there mechanical constraints to enforce?** — If the task introduces a pattern that should always be followed, encode it as a linter rule or structural test, not just a comment.
+4. **Can you leave the repo more legible than you found it?** — If you find stale docs, undocumented assumptions, or missing cross-links while working, fix them as part of the task.
+5. **Is the change reversible and verifiable by an agent?** — Prefer designs where the agent can validate its own output (tests, CI, observable behavior) without human intervention.
 
 ---
 
